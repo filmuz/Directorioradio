@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1242" height="2436" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1242" height="2436" fill="#2E7D32"/>
+  
+  <!-- Main logo circle -->
+  <circle cx="621" cy="1218" r="150" fill="#4CAF50"/>
+  
+  <!-- Location pin -->
+  <circle cx="621" cy="1080" r="30" fill="#FFFFFF"/>
+  <ellipse cx="621" cy="1370" rx="25" ry="50" fill="#FFFFFF"/>
+  <circle cx="621" cy="1080" r="6" fill="#2E7D32"/>
+  
+  <!-- Directorio text -->
+  <text x="621" y="1550" font-family="Arial, sans-serif" font-size="60" font-weight="bold" 
+        text-anchor="middle" fill="#FFFFFF">Directorio</text>
+  
+  <!-- Tuxpan text -->
+  <text x="621" y="1620" font-family="Arial, sans-serif" font-size="70" font-weight="bold" 
+        text-anchor="middle" fill="#FFFFFF">Tuxpan</text>
+  
+  <!-- Decorative line -->
+  <rect x="521" y="1700" width="200" height="8" fill="#FFFFFF" rx="4"/>
+</svg>
